@@ -1,7 +1,7 @@
 <?php
-require 'phpmailer/PHPMailer.php';
-require 'phpmailer/SMTP.php';
-require 'phpmailer/Exception.php';
+require 'PHPMailer.php';
+require 'SMTP.php';
+require 'Exception.php';
 
 $title = "New message";
 $name = $_POST['name'];
